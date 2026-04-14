@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHP Interview Prep | PrepPortal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme" data-category="php">
+    <div id="app">
+        <nav class="nav-glass">
+            <a href="index.html" class="logo">Prep<span>Portal</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="html-prep.html">HTML</a></li>
+                <li><a href="css-prep.html">CSS</a></li>
+                <li><a href="js-prep.html">JS</a></li>
+                <li><a href="php-prep.html" class="active">PHP</a></li>
+                <li><a href="ci3-prep.html">CI3</a></li>
+                <li><a href="ci4-prep.html">CI4</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-btn" id="theme-toggle">☀️</button>
+            </div>
+        </nav>
+        <main class="content-container">
+            <div class="prep-layout">
+                <aside class="sidebar glass">
+                    <ul class="sidebar-menu">
+                        <li class="sidebar-item"><a href="#qa" class="sidebar-link active">Interview Q&A</a></li>
+                        <li class="sidebar-item"><a href="#practice" class="sidebar-link">Practice Chat</a></li>
+                        <li class="sidebar-item"><a href="#objective" class="sidebar-link">Objective MCQ</a></li>
+                    </ul>
+                </aside>
+                <section class="main-content">
+                    <h1 class="gradient-text" style="font-size: 2.5rem; margin-bottom: 30px;">PHP Core Interview Master</h1>
+                    <div id="qa" class="section-area">
+                        <h2 style="margin-bottom: 20px;">Common Interview Questions</h2>
+                        <div id="qa-list">
+                            <!-- Populated dynamically by JS -->
+                        </div>
+                    </div>
+                    <div id="practice" class="section-area" style="margin-top: 60px;">
+                        <h2 style="margin-bottom: 20px;">Interactive Practice Agent</h2>
+                        <div class="glass chat-container">
+                            <div class="chat-messages" id="chat-messages"></div>
+                            <div class="chat-input-area">
+                                <input type="text" id="chat-input" class="chat-input" placeholder="Type your answer here...">
+                                <button id="chat-send" class="btn-primary">Send</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="objective" class="section-area" style="margin-top: 60px;">
+                        <h2 style="margin-bottom: 20px;">Objective Quiz (MCQ)</h2>
+                        <div class="glass mcq-container" id="mcq-area"></div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

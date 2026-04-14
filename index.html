@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrepPortal | Premium Interview Hub</title>
+    <meta name="description" content="Master HTML, CSS, JS, PHP, CI3, and CI4 interviews with our interactive prep portal.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <div id="app">
+        <!-- Navigation -->
+        <nav class="nav-glass">
+            <a href="index.html" class="logo">Prep<span>Portal</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="html-prep.html">HTML</a></li>
+                <li><a href="css-prep.html">CSS</a></li>
+                <li><a href="js-prep.html">JS</a></li>
+                <li><a href="php-prep.html">PHP</a></li>
+                <li><a href="ci3-prep.html">CI3</a></li>
+                <li><a href="ci4-prep.html">CI4</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-btn" id="theme-toggle">☀️</button>
+            </div>
+        </nav>
+
+        <main class="content-container">
+            <!-- Hero Section -->
+            <div class="hero-text" style="text-align: center; margin-bottom: 60px;">
+                <h1 style="font-size: 3.5rem; margin-bottom: 20px;">Master Your <span class="gradient-text">Interview Patterns</span></h1>
+                <p style="font-size: 1.2rem; color: var(--text-muted); max-width: 800px; margin: 0 auto;">
+                    Select a technology to start your preparation with detailed Q&A, interactive AI practice, and objective quizzes.
+                </p>
+            </div>
+
+            <!-- Subject Grid -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px;">
+                <a href="html-prep.html" class="glass qa-card" style="text-decoration: none;">
+                    <h3>HTML5 Interview</h3>
+                    <p>Structure, Semantics & SEO.</p>
+                </a>
+                <a href="css-prep.html" class="glass qa-card" style="text-decoration: none;">
+                    <h3>CSS3 Prep</h3>
+                    <p>Modern Layouts, Animations & Grid.</p>
+                </a>
+                <a href="js-prep.html" class="glass qa-card" style="text-decoration: none;">
+                    <h3>JavaScript Mastery</h3>
+                    <p>Core, ES6+, Async & Dom.</p>
+                </a>
+                <a href="php-prep.html" class="glass qa-card" style="text-decoration: none;">
+                    <h3>PHP Core</h3>
+                    <p>Scripting, Sessions & Database.</p>
+                </a>
+                <a href="ci3-prep.html" class="glass qa-card" style="text-decoration: none;">
+                    <h3>CodeIgniter 3</h3>
+                    <p>Classic MVC Architecture.</p>
+                </a>
+                <a href="ci4-prep.html" class="glass qa-card" style="text-decoration: none;">
+                    <h3>CodeIgniter 4</h3>
+                    <p>Modern PHP Framework Standards.</p>
+                </a>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 PrepPortal Interview Hub. Built for Success.</p>
+        </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
